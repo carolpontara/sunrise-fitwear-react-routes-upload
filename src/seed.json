@@ -1,0 +1,76 @@
+[
+  {
+    "id": "top-basic",
+    "name": "Top Basic Sunrise",
+    "model": "Top",
+    "price": 69.9,
+    "colors": [
+      "Rosa Neon",
+      "Preto",
+      "Branco"
+    ],
+    "sizes": [
+      "PP",
+      "P",
+      "M",
+      "G"
+    ],
+    "image": "",
+    "badges": [
+      "compressão",
+      "novo"
+    ],
+    "description": "Top de alta sustentação com tecido de compressão leve e toque macio. Ideal para treinos funcionais e corrida.",
+    "images": [
+      ""
+    ]
+  },
+  {
+    "id": "legging-power",
+    "name": "Legging Power",
+    "model": "Legging",
+    "price": 129.9,
+    "colors": [
+      "Pink",
+      "Grafite",
+      "Vinho"
+    ],
+    "sizes": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ],
+    "image": "",
+    "badges": [
+      "cintura alta"
+    ],
+    "description": "Legging cintura alta com compressão e conforto para modelar sem perder mobilidade. Não fica transparente.",
+    "images": [
+      ""
+    ]
+  },
+  {
+    "id": "shorts-biker",
+    "name": "Shorts Biker",
+    "model": "Shorts",
+    "price": 89.9,
+    "colors": [
+      "Rosa Chiclete",
+      "Preto"
+    ],
+    "sizes": [
+      "P",
+      "M",
+      "G"
+    ],
+    "image": "",
+    "badges": [
+      "tendência"
+    ],
+    "description": "Shorts biker com proteção UV e cós anatômico. Perfeito para treinos e looks casuais.",
+    "images": [
+      ""
+    ]
+  }
+]
